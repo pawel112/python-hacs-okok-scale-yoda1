@@ -1,0 +1,13 @@
+{
+  "domain": "okok_yoda1",
+  "name": "OKOK Yoda1",
+  "version": "1.0.0",
+  "config_flow": true,
+  "documentation": "https://github.com/pawel112/python-hacs-okok-scale-yoda1",
+  "issue_tracker": "https://github.com/pawel112/python-hacs-okok-scale-yoda1/issues",
+  "requirements": [],
+  "dependencies": [],
+  "codeowners": ["@pawel112"],
+  "iot_class": "local_push",
+  "homeassistant": "2023.1.0"
+}

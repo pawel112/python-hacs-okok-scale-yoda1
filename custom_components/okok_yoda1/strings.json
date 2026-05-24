@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "OKOK Yoda1 — konfiguracja",
+        "description": "Podaj encję wagi oraz wzrost użytkownika.",
+        "data": {
+          "weight_entity": "Encja wagi (np. sensor.esp_32_waga)",
+          "height": "Wzrost w metrach (np. 1.75)"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Integracja już jest skonfigurowana."
+    },
+    "error": {
+      "invalid_height": "Wzrost musi być liczbą z zakresu 0.5–2.5 m.",
+      "entity_not_found": "Nie znaleziono podanej encji w Home Assistant."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Zmień ustawienia",
+        "data": {
+          "weight_entity": "Encja wagi",
+          "height": "Wzrost (m)"
+        }
+      }
+    }
+  }
+}
